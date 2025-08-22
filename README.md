@@ -77,7 +77,17 @@ Impact -
 - Enables Scalability: Works across multiple AWS accounts without additional human effort.
 - Audit & Compliance Ready: Full event logging simplifies regulatory reporting and forensic analysis.
 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+Tools & Services Used
+- AWS CloudTrail: Captures API activity logs.
+- AWS EventBridge: Routes security events to Lambda.
+- AWS Lambda (Python): Executes incident response actions automatically.
+- AWS Security Groups: Creates isolated environments for compromised resources.
+- Amazon SNS / Slack: Sends real-time notifications.
+- Terraform: Defines and deploys infrastructure as code.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Architecture  
 
@@ -110,12 +120,6 @@ MTTD (Mean Time to Detect): < 10 seconds (CloudTrail → EventBridge → Lambda)
 MTTR (Mean Time to Respond): < 30 seconds (Auto quarantine + notifications)
 Logging: S3 stores raw event JSON + Lambda response logs for every incident.
 Dashboards: Can integrate with CloudWatch dashboards for visualization.
-
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-  
-
 
 
 
